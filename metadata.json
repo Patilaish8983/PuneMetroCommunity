@@ -1,0 +1,6 @@
+{
+  "name": "SamadhanSetu",
+  "description": "Your Personal AI Civic Guide for Pune and Maharashtra Citizen Charter resolution, action roadmaps, and direct officer outreach.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
